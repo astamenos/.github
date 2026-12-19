@@ -9,11 +9,14 @@
   Minneapolis, MN
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/astamenos">LinkedIn</a> ·
-  <a href="https://ouroborosconsulting.org">ouroborOS Consulting</a> ·
-  <a href="mailto:astamenos@gmail.com">Email</a>
-</p>
+<div align="center">
+  <a href="https://github.com/astamenos"><img src="https://img.shields.io/badge/GitHub-232925?style=for-the-badge&logo=github&labelColor=191B1C&color=191B1C&logoColor=E8E6E3" alt="GitHub"></a>
+  <a href="https://www.figma.com/@astamenos"><img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&labelColor=191B1C&color=191B1C&logoColor=E8E6E3" alt="Figma"></a>
+  <a href="https://www.linkedin.com/in/astamenos"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&labelColor=191B1C&color=191B1C&logoColor=E8E6E3"></a>
+  <a href="https://astamenos.substack.com"><img src="https://img.shields.io/badge/Substack-FF6320?style=for-the-badge&logo=substack&labelColor=191B1C&color=191B1C&logoColor=E8E6E3" alt="Substack"></a>
+  <a href="https://x.com/astamenos"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&labelColor=191B1C&color=191B1C&logoColor=E8E6E3" alt="X"></a>
+  <a href="https://www.threads.net/@astamenos"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&labelColor=191B1C&color=191B1C&logoColor=E8E6E3" alt="Threads"></a>
+</div>
 
 ---
 
@@ -72,3 +75,15 @@ Research interests include Bayesian modeling, longitudinal and spatiotemporal da
 - **MS, Statistics** — North Carolina State University
 - **BS, Economics** — The Pennsylvania State University
 - **Biostatistics graduate research and coursework** — University of Minnesota School of Public Health; NIH T32 Fellow
+
+[badge-gh]: https://img.shields.io/badge/-GitHub-232925?style=for-the-badge&logo=github&logoColor=white
+[badge-li]: https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white
+[badge-substack]: https://img.shields.io/badge/-Substack-FF6320?style=for-the-badge&logo=substack&logoColor=white
+[badge-x]: https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white
+[badge-threads]: https://img.shields.io/badge/-Threads-000000?style=for-the-badge&logo=threads&logoColor=white
+
+[github]: https://github.com/astamenos
+[linkedin]: https://www.linkedin.com/in/astamenos
+[substack]: https://astamenos.substack.com
+[x-profile]: https://x.com/astamenos
+[threads-profile]: https://www.threads.net/astamenos
