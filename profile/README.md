@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.png" alt="Apostolos Stamenos — Data Scientist focused on statistics, machine learning, agentic AI, and privacy" width="100%">
+<img src="./profile-banner.png" alt="Apostolos Stamenos — Data Scientist focused on statistics, machine learning, agentic AI, and privacy" width="100%">
 
 <h1 align="center">Apostolos Stamenos, MS</h1>
 
