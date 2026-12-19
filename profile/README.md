@@ -1,11 +1,9 @@
-<p align="center">
-  <img src="assets/profile-banner.png" alt="Apostolos Stamenos — Data Scientist focused on statistics, machine learning, agentic AI, and privacy" width="100%">
-</p>
+<img src="https://raw.githubusercontent.com/astamenos/astamenos/main/.github/assets/profile-banner.png" alt="Apostolos Stamenos — Data Scientist focused on statistics, machine learning, agentic AI, and privacy" width="100%">
 
 <h1 align="center">Apostolos Stamenos, MS</h1>
 
 <p align="center">
-  <strong>Data Scientist · Statistics & Machine Learning · Agentic AI & Privacy</strong><br>
+  <strong>Data Science · Statistics & Machine Learning · Agentic AI & Privacy  · Design</strong><br>
   Minneapolis, MN
 </p>
 
